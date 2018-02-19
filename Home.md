@@ -5,15 +5,18 @@ Vortoj(IoT Management System)の使い方や導入方法をお探しの方は, �
 
 ## Vortoj
 IoTデバイスを取り扱う, あなたのソリューションです.<br>
+
 SecHack365プロジェクトで作成され, OSSとして提供しています.
 
 ## What's "Vortoj" ?
 "Vortoj" とは, Esperanto語で「言の葉」という意味の言葉です.<br>
+
 私たちの持っているIoTデバイスをつなげ, 情報を伝え続けていくという気持ちが込められています.
 
 ## About
 ### Vortoj-PacketFilter
 packetをキャプチャするモジュールです. 実行して起動することで, ブリッジに接続されIoTたデバイスのpacketを集めるはたらきをします.<br>
+
 集められたpacketは, Mysqlによって管理されたDBに格納され, プロセス間通信を行いパケットデータを後述するWebAPIサーバに送ります.
 
 ### Vortoj-APIServer
