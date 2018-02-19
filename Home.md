@@ -1,4 +1,9 @@
-# Vortoj
+# Welcome to Vortoj !
+\~SecHack365が生み出した~画期的な~IoT管理システム\~
+
+Vortoj(IoT Management System)の使い方や導入方法をお探しの方は, こちらのWikiをご覧ください.
+
+## Vortoj
 IoTデバイスを取り扱う, あなたのソリューションです.
 SecHack365プロジェクトで作成され, OSSとして提供しています.
 
